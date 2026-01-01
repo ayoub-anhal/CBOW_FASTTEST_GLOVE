@@ -1,0 +1,9 @@
+# Core scientific and data libraries
+numpy
+pandas
+matplotlib
+
+# NLP and ML libraries
+gensim
+scikit-learn
+
